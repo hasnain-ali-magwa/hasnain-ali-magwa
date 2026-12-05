@@ -173,21 +173,10 @@
 
 <p align="center">
 
-<a href="https://profile.hackthebox.com/profile/019db190-eff5-72f8-af4c-ece6ac26881e">
-<img src="https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-</a>
-
 <a href="https://tryhackme.com/p/hasnainalimagwa">
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
-<a href="https://leetcode.com/u/hasnain_ali_magwa/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/hasnainalimagwa">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
 
 </p>
 
